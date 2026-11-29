@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "published": "2026-11-26T19:54:44.263Z",
- "notes": "· 「镜头推进·焦点转移」的背景改成四种：图片 / 文字 / 视频 / 时间线素材。去掉了「不要背景」和「纯背景样式」两个按钮：图片不上传就是透明背景（和以前「不要背景」一样）；老工程里用了纯背景样式的照常显示、照常能改。\n· 背景选「文字」：写一段字当背景（能改字号、颜色、上中下位置、字后面压暗），开场模糊偏暗，推完变清楚变亮；也能在预览里双击这段字直接改。\n· 背景选「视频」：上传一段视频当背景，同样开场模糊、推完清楚，跟着镜头一起放大。\n· 嵌在里面的素材比外面那条晚结束时，外面那条自动拉长到一样长（旗子不动，多出来的时间加在「停」后面）；只拉长、不缩短。\n· 点「🎯 拾取」后鼠标变成 🎯 图标（以前那个螺旋图标没显示出来），鼠标移到预览、时间线上也都是 🎯；点到素材或按 Esc 恢复。",
+ "published": "2026-11-29T22:28:40.616Z",
+ "notes": "· 「层级结构图」把某张卡藏起来（显隐 · 消失）后，它那一头横线外面的虚线也跟着一起消失，不会再悬在空中。\n· 「层级结构图」开头的生长动画有了单独的开关：右侧「持续时间」正下方多了一块「生长动画」，打勾 = 一层层长出来，取消 = 整体淡入或直接出现（二选一）。\n· 生长动画开着时，素材条上多一面「长」旗子（落在长完的那一秒）：往左拖 = 长得快，往右拖 = 长得慢。\n· 「层级结构图」的「分段时间」默认收起来了，要调时点一下展开；展开 / 收起过一次后，下次照你上次的样子。",
  "studio": {
-  "version": "v62.0",
-  "file": "studio/EffectStudio-v62.0-fb81199550.zip",
-  "zipSha": "fb8119955084ff201502618492c5f94aa63644050d1bcf5843e638a6d2fd416c",
-  "size": 280948,
+  "version": "v63.1",
+  "file": "studio/EffectStudio-v63.1-d217e370c7.zip",
+  "zipSha": "d217e370c7eb33e0b1c95735253a2c31e3d6dbfe5e2d42bf4469886a66127747",
+  "size": 281039,
   "files": [
    {
     "path": "server.js",
-    "sha": "bb8e652f02379a719e497d81628a901c800af7abe5ce6d18acb2e3c3320dff2d"
+    "sha": "4a2128bf1131b781385699309aa4d68f399742c302a58616b3c2288272be0e84"
    },
    {
     "path": "start.bat",
@@ -62,7 +62,7 @@
    },
    {
     "path": "public/index.html",
-    "sha": "14e18168e6157ae6ff0490d8fa46bce052784ed8621af3753f0ccdece32b9f9c"
+    "sha": "119ae3e6f491d39c54bfdfc7105bf46a1a788a923310fe9f5c17bbb06e46ab54"
    },
    {
     "path": "public/js/00-stability.js",
@@ -74,7 +74,7 @@
    },
    {
     "path": "public/js/02-preview.js",
-    "sha": "c1200d43880953e889cf038e2a220f80aad958f5950aff9394eb2ae29eefcfda"
+    "sha": "fbb19c27c3244a60032d634a5253d79db1d9a48b6753a9e53653c4a4540d6d5e"
    },
    {
     "path": "public/js/03-effects-io.js",
@@ -223,9 +223,9 @@
    "id": "advantage-vs",
    "name": "优势对比卡",
    "description": "金属天平两边的秤盘里各坐着一张卡（比如「有钱 vs 没钱」）：先平着落进盘里、轻轻晃着制造悬念，然后优势那边「咚」地砸下去——画面一震、盘底冲出光圈、火花往上炸、头顶打下一道光柱，优势卡放大发光弹出「✓ 优势」，另一张被翘高、变灰发抖。文字、图标、哪边赢、配色、天平材质都能换。",
-   "file": "effects/advantage-vs-3f3e5a48e3.zip",
-   "zipSha": "3f3e5a48e35d1cdade50ae86f48010767dbf2ce926aaa956a67f97c5fb7f78f7",
-   "size": 576032,
+   "file": "effects/advantage-vs-430ec41d97.zip",
+   "zipSha": "430ec41d979f67b2eb18f29a7492bb090a2996517ffe35681558a407aab7a2d0",
+   "size": 577469,
    "files": [
     {
      "path": "advantage-vs/effect.html",
@@ -257,7 +257,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -305,7 +305,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -317,7 +317,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -325,9 +325,9 @@
    "id": "ai-us-vs-cn",
    "name": "中美AI·结构优势对比",
    "description": "00:05:15 美国技术领先 VS 中国产业领先",
-   "file": "effects/ai-us-vs-cn-b602d33af3.zip",
-   "zipSha": "b602d33af30ae505cef9f4a821987d8e4dd285dae35385c67586ac41e6614be3",
-   "size": 595632,
+   "file": "effects/ai-us-vs-cn-f93f1b3209.zip",
+   "zipSha": "f93f1b320947f503be8173ef454b898b5ae615437b36f7798753e5dd1b1acbd9",
+   "size": 597069,
    "files": [
     {
      "path": "ai-us-vs-cn/bundle.js",
@@ -363,7 +363,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -411,7 +411,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -423,7 +423,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -431,9 +431,9 @@
    "id": "avatar-slot-card",
    "name": "头像槽位卡",
    "description": "一张带缝纫线和角花的渐变卡片：上面标题 + 英文花体小字，下面一排（或几排）圆形孔洞放人物头像。孔洞数量、大小可调；每个孔洞能放照片或视频，每个头像都能打不透明度关键帧做渐隐，淡掉后露出白色半透明的空槽；整张卡能换底色、去色、高亮。",
-   "file": "effects/avatar-slot-card-794b4cd7e5.zip",
-   "zipSha": "794b4cd7e5e22182a4990bfba9437ebbfe37163aa618934f2582a33f90349460",
-   "size": 583081,
+   "file": "effects/avatar-slot-card-c917bb325f.zip",
+   "zipSha": "c917bb325f1d59685b931671bf9af25d951483145c822b24f9e2630fba0f7362",
+   "size": 584518,
    "files": [
     {
      "path": "avatar-slot-card/effect.html",
@@ -465,7 +465,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -513,7 +513,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -525,7 +525,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -533,9 +533,9 @@
    "id": "balance-scale",
    "name": "老人与小孩天平",
    "description": "天平左边老人、右边小孩，按比重倾斜并回摆到平衡",
-   "file": "effects/balance-scale-e4370a65ca.zip",
-   "zipSha": "e4370a65ca9cadf82333bdfa0512503b0eae212b5a0073ac088a98fb9fbbfb70",
-   "size": 567214,
+   "file": "effects/balance-scale-d1cd83b445.zip",
+   "zipSha": "d1cd83b44599ea4ce4323a9e0241712f4fff62ea09373e5a67ebbcf6763c8036",
+   "size": 568651,
    "files": [
     {
      "path": "balance-scale/effect.html",
@@ -567,7 +567,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -615,7 +615,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -627,7 +627,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -635,9 +635,9 @@
    "id": "bg-pattern",
    "name": "纯背景",
    "description": "整屏的纯背景：底色（纯色 / 对角渐变 / 中心向外渐变 / 上下渐变）+ 重复图案（方格、坐标纸、点阵、菱形、斜纹、蜂窝……）+ 构图（中心光、暗角、透视地面、光斑、放射光束……），可以垫一张照片。23 个版式分「基础 / 构图 / 图片」三组，一点就换；颜色用公共配色库。 v48.0：图案多了「文字」—— 自己打的字一排排铺满，一排往左一排往右慢慢走（半透明不抢画面）；所有图案能整体转角度。",
-   "file": "effects/bg-pattern-20b7df1625.zip",
-   "zipSha": "20b7df16258c88e3411d133097ffb632de875d128dc7fb1a2c6844068e466094",
-   "size": 576861,
+   "file": "effects/bg-pattern-79fffbb2ce.zip",
+   "zipSha": "79fffbb2cef365112ebda86c06476d1da5bbf387a22301e98acda04e8c899459",
+   "size": 578298,
    "files": [
     {
      "path": "bg-pattern/effect.html",
@@ -669,7 +669,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -717,7 +717,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -729,7 +729,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -737,9 +737,9 @@
    "id": "bid-bar-chart",
    "name": "竞价柱状图",
    "description": "几根柱子比数值：柱子从下面长上来，柱顶是圆形名牌卡（公司 / 人物），柱子左边写数值和说明，数值变了数字会跳；同一根柱子再出价时，旧的说明嵌进背景。可以让某张卡高亮。",
-   "file": "effects/bid-bar-chart-c2a65832a8.zip",
-   "zipSha": "c2a65832a872e0f5edcb9e2b9075086768b40b89badfaa48e780b95fece081fc",
-   "size": 582248,
+   "file": "effects/bid-bar-chart-c44b931080.zip",
+   "zipSha": "c44b93108057a3393f3be476424295ff7d0f24cb59e69caeedebce3f3fd18ad5",
+   "size": 583685,
    "files": [
     {
      "path": "bid-bar-chart/effect.html",
@@ -771,7 +771,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -819,7 +819,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -831,7 +831,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -839,9 +839,9 @@
    "id": "blur-text",
    "name": "模糊浮现（BlurText）",
    "description": "词块从虚焦中逐个清晰",
-   "file": "effects/blur-text-1abe97ae98.zip",
-   "zipSha": "1abe97ae98dd3b62bcb3b5553ca2650ee8e5b6b992b84b3460e4664c0508027f",
-   "size": 595993,
+   "file": "effects/blur-text-d640cbee3e.zip",
+   "zipSha": "d640cbee3e1dea7111f96be8d20808ceceafc7c452cb541a64fdaa76daababe4",
+   "size": 597430,
    "files": [
     {
      "path": "blur-text/bundle.js",
@@ -877,7 +877,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -925,7 +925,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -937,7 +937,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -945,9 +945,9 @@
    "id": "brand-wall",
    "name": "品牌背景墙",
    "description": "品牌卡片墙，两种排版：斜放的四排左右交替滚动 / 画面左右两列上下滚动（中间留给人物）；每排 / 每列方向和快慢单独改；每张卡可以放宣传图 / 视频再叠加品牌 logo，任意一张可以放大突出；背景渐变可选「无」",
-   "file": "effects/brand-wall-3790625e82.zip",
-   "zipSha": "3790625e8237a7790777a69b5836e790296cb6ea88e8a404cad7c3d63481faef",
-   "size": 582767,
+   "file": "effects/brand-wall-c2be47b0a4.zip",
+   "zipSha": "c2be47b0a4ee6119a2a7dd1259fc49572700f133eb536ba17911971adad671e1",
+   "size": 584204,
    "files": [
     {
      "path": "brand-wall/effect.html",
@@ -979,7 +979,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1027,7 +1027,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1039,7 +1039,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1047,9 +1047,9 @@
    "id": "brief-board",
    "name": "讲解要点板",
    "description": "顶部一个大标题，下面一格一格的小标题卡：讲到哪一条，哪一条就变成高亮色，讲过去再换回常态色，换色可以选闪动 / 渐变 / 扫光 / 翻面。背景可以放自己的照片或视频，上面压一层可调浓度的半透明黑。每张卡可以是文字、照片、视频或镂空；预览区右键拖动可以转 X / Y / Z 三轴",
-   "file": "effects/brief-board-772eef993c.zip",
-   "zipSha": "772eef993c4bb7048251690083d4d8b0c9cbbe68ac2c5b4a0492010f66f0a816",
-   "size": 586330,
+   "file": "effects/brief-board-100d1829cf.zip",
+   "zipSha": "100d1829cf2c7c1433b686396d6922cf664f40be4dbf56f390f26d927037e758",
+   "size": 587767,
    "files": [
     {
      "path": "brief-board/effect.html",
@@ -1081,7 +1081,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1129,7 +1129,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1141,7 +1141,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1149,9 +1149,9 @@
    "id": "camera-push-focus",
    "name": "镜头推进·焦点转移",
    "description": "一个前景 + 一个背景（背景默认透明，也可以放图片 / 文字 / 视频 / 时间线上的另一条素材）：开场前景清楚、可画一圈描边，背景模糊偏暗；镜头往前推，前景放大、变糊变暗、往自己那一侧让开，背景变清楚变亮，灯光从前景移到背景。可调推进距离和前后距离。版式：单前景推进 / 夹景开门 / 穿越前景 / 拉回 / 多图推拉（几张照片前后排开，一张张往前推或拉回）。背景也可以描边（默认关）。 前景 / 背景一键互换；前景、背景都能在预览里拖动、拉四角改大小。",
-   "file": "effects/camera-push-focus-c3838b53be.zip",
-   "zipSha": "c3838b53be96a240f9cb5171ec20f25d98499fa5a82abb391863f409bd12a86e",
-   "size": 596975,
+   "file": "effects/camera-push-focus-cb937fbafa.zip",
+   "zipSha": "cb937fbafa6ea60a9c43c92870cf5609794aac26110a8124d4cdf487f1811b6a",
+   "size": 598412,
    "files": [
     {
      "path": "camera-push-focus/effect.html",
@@ -1183,7 +1183,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1231,7 +1231,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1243,7 +1243,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1251,9 +1251,9 @@
    "id": "caption-track",
    "name": "常驻双语字幕（CaptionTrack）",
    "description": "中文主行 + 英文小字 + 关键词点亮",
-   "file": "effects/caption-track-4f66b740eb.zip",
-   "zipSha": "4f66b740eb214ec8f1049a9dc2c6e7c30ae8dda85ef1efe5adacbecfaea4630f",
-   "size": 593218,
+   "file": "effects/caption-track-cc29f69a0f.zip",
+   "zipSha": "cc29f69a0fe94e02a9d9cf20a4e04e463c5dadb3dd402085dae90915642dfcb5",
+   "size": 594655,
    "files": [
     {
      "path": "caption-track/bundle.js",
@@ -1289,7 +1289,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1337,7 +1337,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1349,7 +1349,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1357,9 +1357,9 @@
    "id": "card-arc-stack",
    "name": "卡片弧形叠排",
    "description": "卡片依次飞进来，左右叠在一起排成一道朝向镜头的弧，中间最大最靠前、两边往后转；还有「放大 → 平躺巡览」排版：第 1 张先当小窗、推到满屏，再拉回成斜躺的一排，逐张高亮（其他卡变暗），最后全部展示。每张卡可以是文字、照片、视频或镂空，内容不够会循环填充，不会出现空白卡",
-   "file": "effects/card-arc-stack-daeb4f00fa.zip",
-   "zipSha": "daeb4f00fab3cf851ba7d0a119da8879221becdea8cf07ebcc7ef337b082bcc2",
-   "size": 583704,
+   "file": "effects/card-arc-stack-f06f8c7d7e.zip",
+   "zipSha": "f06f8c7d7ef1bc28e5e139aba14d03874655850fab6f3655507cf8f3ee734ea6",
+   "size": 585141,
    "files": [
     {
      "path": "card-arc-stack/effect.html",
@@ -1391,7 +1391,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1439,7 +1439,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1451,7 +1451,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1459,9 +1459,9 @@
    "id": "card-deal",
    "name": "发牌展开（Card Deal）",
    "description": "卡片可放照片或文字，从底部依序发出，展开成扇形并回弹，每张卡片可单独设置进场、停留、退出时长",
-   "file": "effects/card-deal-5dcdac01f5.zip",
-   "zipSha": "5dcdac01f5f63e154cb55f36e3785bfc28386ee1ccc8f80c85b4a1468105e246",
-   "size": 578406,
+   "file": "effects/card-deal-859277c9d6.zip",
+   "zipSha": "859277c9d688c9c9d5a346cd95d803bc2d68a8c8aedf9e414b1b644fba74e559",
+   "size": 579843,
    "files": [
     {
      "path": "card-deal/effect.html",
@@ -1493,7 +1493,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1541,7 +1541,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1553,7 +1553,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1561,9 +1561,9 @@
    "id": "card-fly-grid",
    "name": "卡片飞入拼格",
    "description": "一组卡片从画外依次飞进来，拼成整齐的格子（九宫格 / 三列两行等），最后可以原路飞出、淡出或掉落；每张卡可以是文字、照片或视频，内容不够会循环填充，不会出现空白卡",
-   "file": "effects/card-fly-grid-cc18ed4c3a.zip",
-   "zipSha": "cc18ed4c3a09cbe891bfd34549efbcee3e3e122f4a414d19f5aef59e384d3825",
-   "size": 571007,
+   "file": "effects/card-fly-grid-ee16147ac9.zip",
+   "zipSha": "ee16147ac9b1d2701ff28bb8c369da3168f91c56f3545525324a48da82a90eaa",
+   "size": 572444,
    "files": [
     {
      "path": "card-fly-grid/effect.html",
@@ -1595,7 +1595,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1643,7 +1643,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1655,7 +1655,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1663,9 +1663,9 @@
    "id": "card-grid-zoom",
    "name": "卡片网格推近",
    "description": "一组卡片先拼成格子，镜头再推近其中一张看细节，其他卡片顺势变暗模糊，最后可以拉回网格、停在特写或淡出；每张卡可以是文字、照片或视频，内容不够会循环填充，不会出现空白卡",
-   "file": "effects/card-grid-zoom-09ab58722f.zip",
-   "zipSha": "09ab58722f7a45f6f365f9de985d7bf75249da454c8299b40ed093acfb55c70b",
-   "size": 573585,
+   "file": "effects/card-grid-zoom-f9a39964f8.zip",
+   "zipSha": "f9a39964f827b03416257e11fc73d967860c5d384e585f83bdd1327b3d9e5077",
+   "size": 575022,
    "files": [
     {
      "path": "card-grid-zoom/effect.html",
@@ -1697,7 +1697,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1745,7 +1745,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1757,7 +1757,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1765,9 +1765,9 @@
    "id": "card-hang-sway",
    "name": "吊线悬挂卡",
    "description": "卡片像挂在吊线上一样被一张张放下来，长短不一地悬在空中轻轻摆动，结尾可以收回上去、淡出或断线掉落；每张卡可以是文字、照片或视频，内容不够会循环填充，不会出现空白卡",
-   "file": "effects/card-hang-sway-2a1f3cb3d2.zip",
-   "zipSha": "2a1f3cb3d28bd8a4c0a49088d3824feca58dc26f9a357eeaf418cf42929c3144",
-   "size": 572245,
+   "file": "effects/card-hang-sway-97b2e365af.zip",
+   "zipSha": "97b2e365afd58196cb76e33b7c264af4fa20632de57fa2ccd35fcdb6c780e9eb",
+   "size": 573682,
    "files": [
     {
      "path": "card-hang-sway/effect.html",
@@ -1799,7 +1799,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1847,7 +1847,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1859,7 +1859,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1867,9 +1867,9 @@
    "id": "card-particle-swarm",
    "name": "卡片粒子群",
    "description": "一大片小卡片像粒子一样在空间里漂浮飞过，可调粒子数量、飘动方向和速度；每张卡可以是文字、照片或视频，内容不够会循环填充，不会出现空白卡",
-   "file": "effects/card-particle-swarm-a7bd3de31c.zip",
-   "zipSha": "a7bd3de31c6e79f73f01d6072e0d1fe3b84a6c49f4f8f86039657e6c2c80e237",
-   "size": 573612,
+   "file": "effects/card-particle-swarm-3d8a6bf9ff.zip",
+   "zipSha": "3d8a6bf9ff11a04fe5e6f04708393f0e25e7671b8eb398f9d4457072ddcee79d",
+   "size": 575049,
    "files": [
     {
      "path": "card-particle-swarm/effect.html",
@@ -1901,7 +1901,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -1949,7 +1949,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -1961,7 +1961,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -1969,9 +1969,9 @@
    "id": "card-reveal",
    "name": "卡片依序浮现（Staggered Reveal）",
    "description": "多张作品卡片排成网格，从模糊到清晰依序浮现，缩略图、标题、文字再逐一补上；停留后从最后一张反向上浮淡出",
-   "file": "effects/card-reveal-ed0f60a255.zip",
-   "zipSha": "ed0f60a255099e3d5e4211b6b7a02463e02f280476273321ae52ed3ccf1ee06e",
-   "size": 581721,
+   "file": "effects/card-reveal-0e1766881c.zip",
+   "zipSha": "0e1766881cbc2e7ead28bf78189b6d5d2dbfefd889056b0a9ff09c89bf370e85",
+   "size": 583158,
    "files": [
     {
      "path": "card-reveal/effect.html",
@@ -2003,7 +2003,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -2051,7 +2051,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -2063,7 +2063,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -2071,9 +2071,9 @@
    "id": "card-stack-array",
    "name": "卡片叠出阵列",
    "description": "先出一张首图斜着飞进来，停一会儿之后其余卡片从它背后一张张滑出来散成一叠，最后全部排成上下多行的阵列；预览区右键拖动可以转 X / Y / Z 三轴。每张卡可以是文字、照片、视频或镂空",
-   "file": "effects/card-stack-array-769e052e8f.zip",
-   "zipSha": "769e052e8fdacc4119c5081ff17479fde131ba75bc31c4be0e2ac0dc2cab5544",
-   "size": 574359,
+   "file": "effects/card-stack-array-d9985b8bd0.zip",
+   "zipSha": "d9985b8bd0877b3158b155e36287c85fb11179dc66d8e8e50c37191469afca09",
+   "size": 575796,
    "files": [
     {
      "path": "card-stack-array/effect.html",
@@ -2105,7 +2105,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -2153,7 +2153,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -2165,7 +2165,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -2173,9 +2173,9 @@
    "id": "chapter-bar",
    "name": "常驻章节导航（ChapterBar）",
    "description": "顶部全程在场的本期地图",
-   "file": "effects/chapter-bar-35bedbb62b.zip",
-   "zipSha": "35bedbb62baea0ace90d4f456605be301d4571c462bdf1ea8a7c8c8aea6ff721",
-   "size": 594861,
+   "file": "effects/chapter-bar-38da8335ed.zip",
+   "zipSha": "38da8335ed3c12a9271ffb92d6f77bf8c39e68226d696425866664dee1d0147a",
+   "size": 596298,
    "files": [
     {
      "path": "chapter-bar/bundle.js",
@@ -2211,7 +2211,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -2259,7 +2259,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -2271,7 +2271,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -2279,9 +2279,9 @@
    "id": "chapter-progress",
    "name": "章节进度条",
    "description": "常驻在画面顶部或底部的章节进度条：按每章开始时间分段，进度往前推，当前章节高亮。总时长最长 120 分钟",
-   "file": "effects/chapter-progress-fe0976f670.zip",
-   "zipSha": "fe0976f670048b80c48467df6a041a063de73e859ac29d556558169049a2447a",
-   "size": 570756,
+   "file": "effects/chapter-progress-b2b99ae5fd.zip",
+   "zipSha": "b2b99ae5fd9500110dea9d980d7f910975b551de64df9d0ea486ab6c2f9d6772",
+   "size": 572193,
    "files": [
     {
      "path": "chapter-progress/effect.html",
@@ -2313,7 +2313,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -2361,7 +2361,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -2373,7 +2373,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -2381,9 +2381,9 @@
    "id": "checklist",
    "name": "步骤打勾（Checklist）",
    "description": "流程逐项完成打√",
-   "file": "effects/checklist-526aa9402c.zip",
-   "zipSha": "526aa9402ca225e3045e10b837b826fac5250ec9371a388295a28197cf88d675",
-   "size": 596377,
+   "file": "effects/checklist-6793a6a080.zip",
+   "zipSha": "6793a6a080dfbc9e373fd51638d7a92cc94c797b206592711ae2009dc87bf8c3",
+   "size": 597814,
    "files": [
     {
      "path": "checklist/bundle.js",
@@ -2419,7 +2419,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -2467,7 +2467,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -2479,7 +2479,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -2487,9 +2487,9 @@
    "id": "comment-flow",
    "name": "评论飘过（Comment Flow）",
    "description": "上传评论区截图，生成圆角卡片在画面里随机冒出，入场完成后向一个方向移动；截图不够会循环使用",
-   "file": "effects/comment-flow-82af163da9.zip",
-   "zipSha": "82af163da94cec7dea0319b7fdcfc575a14de2cfba36e3b97da28bd4bd328dba",
-   "size": 577737,
+   "file": "effects/comment-flow-145bf26007.zip",
+   "zipSha": "145bf260078ac4d14e5e21406053bce75b49df7a10469fb91e0d7eccc0559152",
+   "size": 579174,
    "files": [
     {
      "path": "comment-flow/effect.html",
@@ -2521,7 +2521,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -2569,7 +2569,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -2581,7 +2581,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -2589,9 +2589,9 @@
    "id": "country-map",
    "name": "国家高亮地图",
    "description": "3D 暗色世界地图：选一个国家，它从地面升起变成高亮色，其他地方变暗，国界线发着光，远处带景深模糊；国名平躺在地图上浮现（文字转场）。内置 56 个常用国家（东亚、东南亚、南亚 / 中亚 / 西亚、欧洲、美洲、大洋洲 / 非洲）。",
-   "file": "effects/country-map-8c76def972.zip",
-   "zipSha": "8c76def972dca3da6e4af5268682596be87f9b6b166e85525631df9504284495",
-   "size": 3056534,
+   "file": "effects/country-map-3fc8fc3fb1.zip",
+   "zipSha": "3fc8fc3fb1577f5a85cadd6b04e782e8fabc4c7364aa5207e4f636c4ecf069ec",
+   "size": 3058686,
    "files": [
     {
      "path": "country-map/data/ae.json",
@@ -2823,7 +2823,7 @@
     },
     {
      "path": "country-map/effect.html",
-     "sha": "fde03955c48f7150657baf6fbd1b6c1a03b0afbf27c77dcaffd5f1a05ba0e740"
+     "sha": "52d0bf137f31e81f1d3ceaf44911bf672362670483edec53abc68d70313bef4c"
     },
     {
      "path": "country-map/effect.json",
@@ -2855,7 +2855,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -2903,7 +2903,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -2915,7 +2915,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -2923,9 +2923,9 @@
    "id": "danmaku",
    "name": "弹幕",
    "description": "一行文字就是一条弹幕，从画面一侧飘到另一侧；字号、颜色、速度都能调，轨道自动排开、互不重叠；背景透明，可以直接叠在视频上",
-   "file": "effects/danmaku-751a6570cf.zip",
-   "zipSha": "751a6570cf8c67940888cdb903f6ec70d39a1018b61e763f93c420e7cd5f62bd",
-   "size": 577405,
+   "file": "effects/danmaku-e9a3888860.zip",
+   "zipSha": "e9a3888860d72471ba988fd4b46d1f334142a24d35e337e29334f547e0cd9dc4",
+   "size": 578842,
    "files": [
     {
      "path": "danmaku/effect.html",
@@ -2957,7 +2957,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3005,7 +3005,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3017,109 +3017,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
-    }
-   ]
-  },
-  {
-   "id": "doc-highlight",
-   "name": "文档荧光笔",
-   "description": "一页文件 / 新闻原文，讲到哪句，那句被荧光笔划过、红框框住或下划线划出，镜头慢慢推向这一句。",
-   "file": "effects/doc-highlight-3e147b88c8.zip",
-   "zipSha": "3e147b88c89a598101f9f7257433c029f9e65c6cad7f94ba50927bf45841d4ab",
-   "size": 573127,
-   "files": [
-    {
-     "path": "doc-highlight/effect.html",
-     "sha": "4edd3d551817dbc01182e9028acc29ee1a7ceff72f5572c81bdc69bb7349d0c0"
-    },
-    {
-     "path": "doc-highlight/effect.json",
-     "sha": "2d0b5b125502715c6f3d5643646251d9e51b3f171455fd000f76464305033865"
-    },
-    {
-     "path": "_shared/fx-arm-img.js",
-     "sha": "a6a100c7d6136b454ddb309c611f2c999cd20f6badc8596eeeb4fb8dd66ade85"
-    },
-    {
-     "path": "_shared/fx-arm.js",
-     "sha": "a46cb8a42ba2cd4752f0f5b28c9f6d2e542a813b07d4f3414309c3635948bbdd"
-    },
-    {
-     "path": "_shared/fx-bg.js",
-     "sha": "7705242679f2a4476ea777feb6a7ded9a61167dda52b49b44ac0444a8619406d"
-    },
-    {
-     "path": "_shared/fx-caption.js",
-     "sha": "a9c736a822c0ee25f39fd64bb8dcf28a82e2dd66f22212854dcffa46fa466fa2"
-    },
-    {
-     "path": "_shared/fx-cardbg.js",
-     "sha": "08b0394f72d22a6e86983c468d21932f503d5456992f848d9192418991501590"
-    },
-    {
-     "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
-    },
-    {
-     "path": "_shared/fx-disc.js",
-     "sha": "262b50c3f1912d29334261986394ec0519c92a211aa4945dbecc57bda6e0ecb6"
-    },
-    {
-     "path": "_shared/fx-ease.js",
-     "sha": "8a0a0ed6e60b0ba4cc7528ed70105ca63dbbc85cfbdd452c0cb121f9d6e17d96"
-    },
-    {
-     "path": "_shared/fx-explain.js",
-     "sha": "6e7ae0269b60899dd0d2b42b65806956f0c6885d4b0da7ca2871beeb277c101e"
-    },
-    {
-     "path": "_shared/fx-highlight.js",
-     "sha": "41696c241ef0de4813fc95c1ac70a6504b86e23311ac063692774e68779354af"
-    },
-    {
-     "path": "_shared/fx-matte.js",
-     "sha": "9b8793cb17e1022dc4f9b3463e90bbdcdbce9ad59248e9e8d9ccd6ce16e41e29"
-    },
-    {
-     "path": "_shared/fx-net.js",
-     "sha": "3603cf3963142c52b8017b3f1314fe5c8eddaa15bb17ff70d8885bcadea2f393"
-    },
-    {
-     "path": "_shared/fx-palettes.js",
-     "sha": "bc67a226ce42d34b572870ad0b38b5f7bbd833a3e270c96cd56af1a63431db65"
-    },
-    {
-     "path": "_shared/fx-point.js",
-     "sha": "f6928bbabd258067e7329c51cb26d50560dd9f7858af8aabcae9166c807c5661"
-    },
-    {
-     "path": "_shared/fx-pyramid.js",
-     "sha": "9098d0f1b207656d7b6c77236c14badedbd56815750b50c713295ec964b68698"
-    },
-    {
-     "path": "_shared/fx-ref.js",
-     "sha": "ecf08f403a2755df873037b07efa9d24c062df0f672780672452d347cbc1d0b1"
-    },
-    {
-     "path": "_shared/fx-ribbon.js",
-     "sha": "44ea99914c41a47bd6f9444237406ebe190aa7f0fb591abbbfa8a623873f7feb"
-    },
-    {
-     "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
-    },
-    {
-     "path": "_shared/fx-transition.js",
-     "sha": "bf10e16028e5c9febb1e177468423b6ebfd922da9da2f8dfd87c7766e6378d33"
-    },
-    {
-     "path": "_shared/fx-video.js",
-     "sha": "870836f55195c4df8b4651b470d70aac9564193ded34b8e456424be0272df803"
-    },
-    {
-     "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3127,9 +3025,9 @@
    "id": "donut-ring-load",
    "name": "环形数字加载",
    "description": "甜甜圈图从正上方顺时针一段接一段画出，中间总计往上数，右侧图例依序滑入；数据可在面板表格里改，也能导入 Excel",
-   "file": "effects/donut-ring-load-7619b4d597.zip",
-   "zipSha": "7619b4d597f69a2ee05a8ab10d75ba811074b2d38fa96ebb164fcb72f8a3f4c5",
-   "size": 929101,
+   "file": "effects/donut-ring-load-3e41cd95c6.zip",
+   "zipSha": "3e41cd95c6d71c4971b8a623a4c6cbce979eacd6e05c7980268f388b83dcbeb6",
+   "size": 930538,
    "files": [
     {
      "path": "donut-ring-load/DrawSVGPlugin.min.js",
@@ -3173,7 +3071,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3221,7 +3119,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3233,7 +3131,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3241,9 +3139,9 @@
    "id": "dot-line-net",
    "name": "点线网",
    "description": "先出现一个稍大的圆点（结点），再出现第二个点和两点之间的一条线，接着从这两个点往外一圈圈长成一张网；然后网上光点流动、几个数据中心亮起来，最后网铺满整个画面。每一段图形旁有标签、画面下方有一句说明（换段时转场换字）。平铺 / 透视两种外观。",
-   "file": "effects/dot-line-net-24c7629522.zip",
-   "zipSha": "24c7629522ab9cd5fb559363582f1df7305c8d7c8e40f3c8481c00954b0dcf84",
-   "size": 584510,
+   "file": "effects/dot-line-net-f19a28702d.zip",
+   "zipSha": "f19a28702d461cfa021579b842c9c0953eed7e9e333da79596a5bd07bd6e8974",
+   "size": 585947,
    "files": [
     {
      "path": "dot-line-net/effect.html",
@@ -3275,7 +3173,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3323,7 +3221,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3335,7 +3233,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3343,9 +3241,9 @@
    "id": "entity-chips",
    "name": "实体名牌（EntityChips）",
    "description": "人物/公司锚定牌,滑入后常驻",
-   "file": "effects/entity-chips-cf8eb0e5d7.zip",
-   "zipSha": "cf8eb0e5d7a39454c854dfbca795f0e5c091ef6604de9d0bcaa10b76d82b150b",
-   "size": 596487,
+   "file": "effects/entity-chips-d72d85e584.zip",
+   "zipSha": "d72d85e584dfcbab16a28921dd5714a0830c6f640acc60e07469558cf4489630",
+   "size": 597924,
    "files": [
     {
      "path": "entity-chips/bundle.js",
@@ -3381,7 +3279,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3429,7 +3327,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3441,7 +3339,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3449,9 +3347,9 @@
    "id": "era-ruler",
    "name": "时代刻度尺",
    "description": "底部一条黑色半透明刻度尺（每年一格、逢 5 年标年份），上面一张张时代卡从开始年铺到结束年，带皇冠和「年份 / ???」；镜头沿刻度尺平移。可以一个个排队出现，也可以把 ??? 一个个揭晓成答案（当前这张亮起、上方出现一行小字）。每张卡都能上传照片 / 视频当背景（人物、产品图），字压在上面。",
-   "file": "effects/era-ruler-573dd83b27.zip",
-   "zipSha": "573dd83b276dea437600385b004fc75d838833b4760bc0675b1d06c663c137c0",
-   "size": 577712,
+   "file": "effects/era-ruler-59cb9d5ca6.zip",
+   "zipSha": "59cb9d5ca6c46be599852a53c2137b55e9a11cc4891dee4e8ab5f0e49fa48323",
+   "size": 579149,
    "files": [
     {
      "path": "era-ruler/effect.html",
@@ -3483,7 +3381,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3531,7 +3429,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3543,7 +3441,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3551,9 +3449,9 @@
    "id": "flag-badge-card",
    "name": "旗标名牌卡",
    "description": "公司 / 品牌 / 国家的名牌卡：圆形国旗 + 英文名 + 中文名 + 白色 logo 格，背景里有立方体、棱形、烟雾或光点从中间缓缓往外涌出、无限循环（公共模块「卡片背景动效」，可以关）。1~4 张并排，每张卡单独设国旗、名字、logo、底色和背景动效。4 种排版（竖牌 / 横牌 / 名片条 / 排名牌），底色 / 高亮 / 去色关键帧和焦点格卡片同一套。",
-   "file": "effects/flag-badge-card-3f9eb91454.zip",
-   "zipSha": "3f9eb914542b3bc2d138ba1e5accac5cec337855b026d356ab6a1c310c4b2ff9",
-   "size": 585305,
+   "file": "effects/flag-badge-card-707003de78.zip",
+   "zipSha": "707003de789e3b0c7f69abfc6a32d5d94966543d865d96da8dbb6de1ab450b2b",
+   "size": 586742,
    "files": [
     {
      "path": "flag-badge-card/effect.html",
@@ -3585,7 +3483,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3633,7 +3531,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3645,7 +3543,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3653,9 +3551,9 @@
    "id": "flow-steps",
    "name": "流程步骤",
    "description": "一排编号卡片，箭头一段段画过去连起来；可以在最后画一条回到开头的循环线。讲到哪一步哪一步亮。",
-   "file": "effects/flow-steps-3eb2d34e7b.zip",
-   "zipSha": "3eb2d34e7b7f66a5dff0dd204dcecaab6c67c050efe227334e56c808e6f80a8c",
-   "size": 572449,
+   "file": "effects/flow-steps-705ba42023.zip",
+   "zipSha": "705ba420238e675dc1f3f8e6f09b4f7f345e1b504d9c1f180b4571a2af50d54c",
+   "size": 573886,
    "files": [
     {
      "path": "flow-steps/effect.html",
@@ -3687,7 +3585,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3735,7 +3633,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3747,7 +3645,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3755,9 +3653,9 @@
    "id": "focus-slot-card",
    "name": "焦点格卡片",
    "description": "一张带细线边框的卡片：上面一行小字 + 大标题，中间一个「格子」，底部一行英文。格子里可以放会换字的文字（用文字转场，18 种转场任选，数字推荐「数字翻滚」）、照片、视频，或者空着留一个虚线框（导出时可透明）。5 种排版预设、底色色块、高亮 / 去色关键帧，和缝线标题卡同一套。",
-   "file": "effects/focus-slot-card-c15e19949a.zip",
-   "zipSha": "c15e19949a16adc6b97ad9050409ef6f89286734bf39c959e6d5a54b548fcc21",
-   "size": 584033,
+   "file": "effects/focus-slot-card-945171adb2.zip",
+   "zipSha": "945171adb2213b2d3bbc977aff83179b9a7d0ef17d6b4dc69b4e515b96199fde",
+   "size": 585470,
    "files": [
     {
      "path": "focus-slot-card/effect.html",
@@ -3789,7 +3687,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3837,7 +3735,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3849,7 +3747,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3857,9 +3755,9 @@
    "id": "formula-bar",
    "name": "大公式条",
    "description": "一块面板中间一条公式（收入 − 成本 = 利润），每一项一个个砸下来；讲到哪一项哪一项高亮，其余压暗；项下面可以挂一行小注。",
-   "file": "effects/formula-bar-34c1069f53.zip",
-   "zipSha": "34c1069f53879e9f1e7fa69cb229fed827454e02f7c0734c854147fb62113108",
-   "size": 572719,
+   "file": "effects/formula-bar-8755d9839d.zip",
+   "zipSha": "8755d9839dea79c4e0e261d0241d44d44994abf3013e43d28db78045820a89b5",
+   "size": 574156,
    "files": [
     {
      "path": "formula-bar/effect.html",
@@ -3891,7 +3789,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -3939,7 +3837,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -3951,7 +3849,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -3959,9 +3857,9 @@
    "id": "growth-curve",
    "name": "增长曲线（GrowthCurve）",
    "description": "平滑曲线动画画出+渐变面积,峰值滚动计数",
-   "file": "effects/growth-curve-aaf72b8841.zip",
-   "zipSha": "aaf72b8841191aea2fd3e6e559ef0e6ca8013728c11e135f7520e5abed63df9e",
-   "size": 599387,
+   "file": "effects/growth-curve-cdc7251904.zip",
+   "zipSha": "cdc7251904755fff078324779955c845e365eccbbdade5327c2c3529ca1161d8",
+   "size": 600824,
    "files": [
     {
      "path": "growth-curve/bundle.js",
@@ -3997,7 +3895,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4045,7 +3943,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4057,25 +3955,25 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
   {
    "id": "hierarchy-tree",
    "name": "层级结构图",
-   "description": "组织架构 / 业务板块那种层级结构图：顶层一张大卡（可放图片，图在左 / 中 / 右），下面一层层分出子卡，折线连接，逐层展开。每张卡都能单独打去色 / 高亮关键帧，也能让一整条链路跟着上级一起变；连线跟着两端卡片自动变亮 / 变暗。",
-   "file": "effects/hierarchy-tree-e7652a2f76.zip",
-   "zipSha": "e7652a2f76b39c564992235e3654337fe2cb8c5713fd36eaec1aa081ff113c1a",
-   "size": 592011,
+   "description": "组织架构 / 业务板块那种层级结构图：顶层一张大卡（可放图片，图在左 / 中 / 右），下面一层层分出子卡，折线连接，逐层展开。每张卡都能单独打去色 / 高亮 / 显隐（渐显 渐隐）关键帧，也能让一整条链路跟着上级一起变；连线跟着两端卡片自动变亮 / 变暗。",
+   "file": "effects/hierarchy-tree-35f5ccc1ef.zip",
+   "zipSha": "35f5ccc1efeb3f94b9c03493f5151af2fd9a3f12d91f0aea21f1845570196cba",
+   "size": 595500,
    "files": [
     {
      "path": "hierarchy-tree/effect.html",
-     "sha": "bbdbab787ffcfee1d48f351f6320cedca637b3e419bf8e861484ce4cd35f4909"
+     "sha": "f6d7f0c684b9fdc189dec76a1e59c9f783020f7bffbef653ea19a1da9cb105ed"
     },
     {
      "path": "hierarchy-tree/effect.json",
-     "sha": "2836ef074a41565e3b3c454dd87db000ab5d92b5399b176441870fd5bee0b640"
+     "sha": "9fc05937df5743df4233f0af493750538ff02247701c260b0bd03c97c962b66f"
     },
     {
      "path": "_shared/fx-arm-img.js",
@@ -4099,7 +3997,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4147,7 +4045,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4159,25 +4057,25 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
   {
    "id": "image-highlight",
    "name": "图片重点标注",
-   "description": "一张截图（PDF、网页、文章）放在卡片里：在预览图上拖框画重点，荧光笔一行接一行从左往右划过，箭头慢慢伸出来指向重点。拖过几行会自动认出文字行、拆成每行一条。",
-   "file": "effects/image-highlight-e40c7b52a2.zip",
-   "zipSha": "e40c7b52a2f1ca97350faeb18e43679f87880b4ef119870209fd488f5f183d8a",
-   "size": 580201,
+   "description": "一张截图（PDF、网页、文章）放在卡片里：在预览图上拖框画重点，荧光笔一行接一行从左往右划过，箭头慢慢伸出来指向重点。拖过几行会自动认出文字行、拆成每行一条。标注时重点以外的地方一起压暗（像聚光灯照着重点）；暗处还可以框几块「模糊区」把原文糊掉，自己在上面加中文翻译。画几个框就有几处标注，每处在素材条上有自己的「标N / 完N」旗子，开始和结束单独控制。",
+   "file": "effects/image-highlight-350db05544.zip",
+   "zipSha": "350db055443c845cfc389c1fe6e2a6ac852296c64970b381941f3aff890b61fc",
+   "size": 587751,
    "files": [
     {
      "path": "image-highlight/effect.html",
-     "sha": "c521d303d07bb4d71af7c02a4ef5bc0b6bff866ba86d29ecf3235acc238c513a"
+     "sha": "c1ab0df01b6f4658f40b8fcb621089eae5474423df2cebcc9b3d902f59feb19b"
     },
     {
      "path": "image-highlight/effect.json",
-     "sha": "9c02930988fe23d1b6c79616a001896bea4027d234e81dab309bedf9884c2c5d"
+     "sha": "94a884e36b92a3b00a47f8da0e371024b16e2522cced8e6e8c86ae6653f9a0af"
     },
     {
      "path": "_shared/fx-arm-img.js",
@@ -4201,7 +4099,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4249,7 +4147,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4261,7 +4159,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4269,9 +4167,9 @@
    "id": "image-layer",
    "name": "单张图片",
    "description": "直接放一张图片（PNG 透明照常保留）：可裁剪、圆角、阴影，入场 / 出场有淡入淡出、左右上下飞、模糊溶解、缩放、弹出、旋转；位置 / 大小 / 旋转 / 关键帧 / 去色和其他效果一样。也可以把图片从电脑直接拖到素材时间线上，从播放头那一秒开始。",
-   "file": "effects/image-layer-4adf853e04.zip",
-   "zipSha": "4adf853e049bf75805ec474650a9e7c2c8f1a3640ddc9c3ddd3ad24490570fc2",
-   "size": 569653,
+   "file": "effects/image-layer-61b32fd476.zip",
+   "zipSha": "61b32fd47630ef160d8cd59121980672fc491544f1a48c2602512b651010d827",
+   "size": 571090,
    "files": [
     {
      "path": "image-layer/effect.html",
@@ -4303,7 +4201,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4351,7 +4249,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4363,7 +4261,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4371,9 +4269,9 @@
    "id": "media-array",
    "name": "素材阵列",
    "description": "上传一张图片 / 一段视频 / 一句文字，排成横 × 竖的阵列；可以做「1 个 → 5 个 → 10 个」的变化，所有个数都在指定区域里自动缩小排好。排列顺序、阵列角度、新增方式可调；位置 / 大小 / 旋转 / 关键帧 / 去色 · 高亮 / 不透明度和其他效果一样。",
-   "file": "effects/media-array-850644a920.zip",
-   "zipSha": "850644a92097509492faab1de39679a0ab92fd0ffa6076ffed5a6eddebfccecf",
-   "size": 578616,
+   "file": "effects/media-array-39d00f287c.zip",
+   "zipSha": "39d00f287c7f0422440ec33b9fc187d52d1c84685fd43059ca08bec83bb3245c",
+   "size": 580053,
    "files": [
     {
      "path": "media-array/effect.html",
@@ -4405,7 +4303,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4453,7 +4351,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4465,7 +4363,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4473,9 +4371,9 @@
    "id": "odometer",
    "name": "翻牌计数器（Odometer）",
    "description": "每位数字滚轮到位",
-   "file": "effects/odometer-d0cb7b22c6.zip",
-   "zipSha": "d0cb7b22c6af5f1d589b2e51b2a24e72badd75170d8bb6b7e0214f70f0c83111",
-   "size": 596530,
+   "file": "effects/odometer-dedb54b2d0.zip",
+   "zipSha": "dedb54b2d0edd9a29a399cb2cdedf87e6f6b6074cf0ebb89835559595d164981",
+   "size": 597967,
    "files": [
     {
      "path": "odometer/bundle.js",
@@ -4511,7 +4409,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4559,7 +4457,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4571,7 +4469,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4579,9 +4477,9 @@
    "id": "people-fill",
    "name": "人群填充",
    "description": "空心人逐个被填充，支持半满状态",
-   "file": "effects/people-fill-cc7b58b65b.zip",
-   "zipSha": "cc7b58b65b63dc40d784369e6e9f514f2ac4a8ce75d9d13e0e6abe3af46972c2",
-   "size": 565996,
+   "file": "effects/people-fill-a579eb046d.zip",
+   "zipSha": "a579eb046d07bc8b4c5eac7301f4a7bbd95139f3283f1bea597105cc7ad45536",
+   "size": 567433,
    "files": [
     {
      "path": "people-fill/effect.html",
@@ -4613,7 +4511,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4661,7 +4559,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4673,7 +4571,109 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
+    }
+   ]
+  },
+  {
+   "id": "photo-scatter-fill",
+   "name": "照片飞入铺满",
+   "description": "上传的照片从屏幕外一张张飞到自己的位置，每张落定后停一下让人看清，下一张再盖上来，大小统一、东倒西歪地互相压着，最后铺满整个画面；飞入方式、顺序、停多久、覆盖厚度都能调",
+   "file": "effects/photo-scatter-fill-ddbf525d25.zip",
+   "zipSha": "ddbf525d2599e7b6e219fc041d91ca066683b82d00df039fe6724ad73020644a",
+   "size": 575846,
+   "files": [
+    {
+     "path": "photo-scatter-fill/effect.html",
+     "sha": "34b586e9a17811c119e5862954f8e2050912a72ad1e292905388feb6fbdc09cf"
+    },
+    {
+     "path": "photo-scatter-fill/effect.json",
+     "sha": "b1ab4354c7de6941dc3e701c90e0fc78e8f78f8325bd7092257827eef370907f"
+    },
+    {
+     "path": "_shared/fx-arm-img.js",
+     "sha": "a6a100c7d6136b454ddb309c611f2c999cd20f6badc8596eeeb4fb8dd66ade85"
+    },
+    {
+     "path": "_shared/fx-arm.js",
+     "sha": "a46cb8a42ba2cd4752f0f5b28c9f6d2e542a813b07d4f3414309c3635948bbdd"
+    },
+    {
+     "path": "_shared/fx-bg.js",
+     "sha": "7705242679f2a4476ea777feb6a7ded9a61167dda52b49b44ac0444a8619406d"
+    },
+    {
+     "path": "_shared/fx-caption.js",
+     "sha": "a9c736a822c0ee25f39fd64bb8dcf28a82e2dd66f22212854dcffa46fa466fa2"
+    },
+    {
+     "path": "_shared/fx-cardbg.js",
+     "sha": "08b0394f72d22a6e86983c468d21932f503d5456992f848d9192418991501590"
+    },
+    {
+     "path": "_shared/fx-cards.js",
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
+    },
+    {
+     "path": "_shared/fx-disc.js",
+     "sha": "262b50c3f1912d29334261986394ec0519c92a211aa4945dbecc57bda6e0ecb6"
+    },
+    {
+     "path": "_shared/fx-ease.js",
+     "sha": "8a0a0ed6e60b0ba4cc7528ed70105ca63dbbc85cfbdd452c0cb121f9d6e17d96"
+    },
+    {
+     "path": "_shared/fx-explain.js",
+     "sha": "6e7ae0269b60899dd0d2b42b65806956f0c6885d4b0da7ca2871beeb277c101e"
+    },
+    {
+     "path": "_shared/fx-highlight.js",
+     "sha": "41696c241ef0de4813fc95c1ac70a6504b86e23311ac063692774e68779354af"
+    },
+    {
+     "path": "_shared/fx-matte.js",
+     "sha": "9b8793cb17e1022dc4f9b3463e90bbdcdbce9ad59248e9e8d9ccd6ce16e41e29"
+    },
+    {
+     "path": "_shared/fx-net.js",
+     "sha": "3603cf3963142c52b8017b3f1314fe5c8eddaa15bb17ff70d8885bcadea2f393"
+    },
+    {
+     "path": "_shared/fx-palettes.js",
+     "sha": "bc67a226ce42d34b572870ad0b38b5f7bbd833a3e270c96cd56af1a63431db65"
+    },
+    {
+     "path": "_shared/fx-point.js",
+     "sha": "f6928bbabd258067e7329c51cb26d50560dd9f7858af8aabcae9166c807c5661"
+    },
+    {
+     "path": "_shared/fx-pyramid.js",
+     "sha": "9098d0f1b207656d7b6c77236c14badedbd56815750b50c713295ec964b68698"
+    },
+    {
+     "path": "_shared/fx-ref.js",
+     "sha": "ecf08f403a2755df873037b07efa9d24c062df0f672780672452d347cbc1d0b1"
+    },
+    {
+     "path": "_shared/fx-ribbon.js",
+     "sha": "44ea99914c41a47bd6f9444237406ebe190aa7f0fb591abbbfa8a623873f7feb"
+    },
+    {
+     "path": "_shared/fx-skin.js",
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
+    },
+    {
+     "path": "_shared/fx-transition.js",
+     "sha": "bf10e16028e5c9febb1e177468423b6ebfd922da9da2f8dfd87c7766e6378d33"
+    },
+    {
+     "path": "_shared/fx-video.js",
+     "sha": "870836f55195c4df8b4651b470d70aac9564193ded34b8e456424be0272df803"
+    },
+    {
+     "path": "_shared/view-controls.js",
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4681,9 +4681,9 @@
    "id": "photo-stack-slide",
    "name": "照片堆叠滑入",
    "description": "一叠照片带着阴影、错开着从画外滑进来：后面的先到，最上面那张晚一步再加速追上，快对齐时错开收小，由快到慢缓停；数量、入画 / 出画方向、整体角度都能调",
-   "file": "effects/photo-stack-slide-3fb4a23f1f.zip",
-   "zipSha": "3fb4a23f1fb7ac0f7e6754794bd99f18e9b11270fff3e2c861c1c4cfff29c3ed",
-   "size": 572677,
+   "file": "effects/photo-stack-slide-5513a6fbb6.zip",
+   "zipSha": "5513a6fbb672fc6803833011bb121acb491694f34370516a69e6a236ed96ca27",
+   "size": 574114,
    "files": [
     {
      "path": "photo-stack-slide/effect.html",
@@ -4715,7 +4715,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4763,7 +4763,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4775,7 +4775,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4783,9 +4783,9 @@
    "id": "pie-focus-split",
    "name": "饼图聚焦拆分",
    "description": "开场圆 + Logo → 扇形由快到慢扫出盖住 Logo → 某一块高亮变色 → 往外抽出 → 在它里面再切出一块子集",
-   "file": "effects/pie-focus-split-4914a97916.zip",
-   "zipSha": "4914a97916c7edadc7e4aa57d75340cf8813b937fc69b64713c99da5bccba18e",
-   "size": 582430,
+   "file": "effects/pie-focus-split-ab70a05c1b.zip",
+   "zipSha": "ab70a05c1b7e58ba7824649ecf02f45e5e5fe47b218511d8b67d898cbd196068",
+   "size": 583867,
    "files": [
     {
      "path": "pie-focus-split/effect.html",
@@ -4817,7 +4817,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4865,7 +4865,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4877,7 +4877,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4885,9 +4885,9 @@
    "id": "point-expand-cards",
    "name": "要点展开卡",
    "description": "要说明几点就出现几张灰色卡片；讲到哪一点，那张卡被颜色擦满亮起来；再讲细节时这张卡变高亮，旁边拉出一个虚线说明框，框里放圆头像、方图、文字要点、大数字或镂空窗口。",
-   "file": "effects/point-expand-cards-94d3eb3c2c.zip",
-   "zipSha": "94d3eb3c2c90e4742017e09dab4b52019091ce04f4a9fa342d3d8e778cc1498d",
-   "size": 581992,
+   "file": "effects/point-expand-cards-223fc28c02.zip",
+   "zipSha": "223fc28c02f763fb1528a38d0cf4d02bc20e99442e204a1db864bcb40679792d",
+   "size": 583429,
    "files": [
     {
      "path": "point-expand-cards/effect.html",
@@ -4919,7 +4919,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -4967,7 +4967,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -4979,7 +4979,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -4987,9 +4987,9 @@
    "id": "pyramid-stack",
    "name": "层叠金字塔",
    "description": "一座金字塔从最下面一层开始一层一层落下叠上去，最后落下塔尖、出标题。每层侧面写层名，旁边一段说明（可开关的小图标 + 标题 + 一段字）用连线指过去；每层顶面能放图片、图上叠字。两种外观：实心台阶 / 透明剖面。层数随便加减。",
-   "file": "effects/pyramid-stack-92e160588d.zip",
-   "zipSha": "92e160588d1dee03bea59932f8338fbd32b0fdcb91b47f9956c7ea8941b4967b",
-   "size": 583930,
+   "file": "effects/pyramid-stack-1706fcc1e5.zip",
+   "zipSha": "1706fcc1e5ddd69e5698824e801725f7144b8885f6b70df0cd9a3b0953f74f93",
+   "size": 585367,
    "files": [
     {
      "path": "pyramid-stack/effect.html",
@@ -5021,7 +5021,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5069,7 +5069,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5081,7 +5081,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5089,9 +5089,9 @@
    "id": "quote-lockup",
    "name": "金句定格卡",
    "description": "逐字揭示金句，划掉旧说法、高亮重点，最后收走",
-   "file": "effects/quote-lockup-a08581644f.zip",
-   "zipSha": "a08581644f7da5096a896359399ab1bf94bf19bd4b24de7836d4ee317f8e6efc",
-   "size": 573320,
+   "file": "effects/quote-lockup-4ff1315d78.zip",
+   "zipSha": "4ff1315d78616df40b824cd80159d4175c4984e245ac59d0ad1eda1fd8b466d1",
+   "size": 574757,
    "files": [
     {
      "path": "quote-lockup/effect.html",
@@ -5123,7 +5123,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5171,7 +5171,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5183,7 +5183,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5191,17 +5191,17 @@
    "id": "relation-graph",
    "name": "关系图",
    "description": "几个节点（方卡或圆卡）之间画带箭头的连线，线上写关系（持股 51%、供货、投资），可以有小圆点沿线流动表示资金 / 货物流向。",
-   "file": "effects/relation-graph-a233e15499.zip",
-   "zipSha": "a233e15499018bd8de1278f653c95347a4295d8e6d63e5ff5a8bd2cc5d3e5b4b",
-   "size": 588582,
+   "file": "effects/relation-graph-317577bb9d.zip",
+   "zipSha": "317577bb9d4a41896764e50bb001103e23f82ab6e8953d09c11b3138278389d9",
+   "size": 595604,
    "files": [
     {
      "path": "relation-graph/effect.html",
-     "sha": "05c082a3cdce0bccf0f6913cadd481c543c8cbe0e18e19eb081c4f3bb3035091"
+     "sha": "9810a7724e4d713955308f772383bfefa343fc1268766433aad9c5d4f573c712"
     },
     {
      "path": "relation-graph/effect.json",
-     "sha": "2832d4c969b8bb6e2302296f05ae380b0534e1fa54f95f7390919502242fb5ac"
+     "sha": "18ee6bd9116158837f1c571674c4a94b2d76224551dc54b03e59cf6b8f03c175"
     },
     {
      "path": "_shared/fx-arm-img.js",
@@ -5225,7 +5225,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5273,7 +5273,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5285,7 +5285,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5293,9 +5293,9 @@
    "id": "restrict-card",
    "name": "限制卡",
    "description": "一张卡片（图片 / 视频 / 文字）先正常出现，然后变灰，再落下一个限制记号（叉 / 禁止圈 / 锁头 / 封条）。表达「限制使用、限制访问、限制观看、被禁止」。图片和视频上可以叠一段文字（有单独开关、能调字号和颜色）。",
-   "file": "effects/restrict-card-585f8fd5d6.zip",
-   "zipSha": "585f8fd5d68c0a2ca59d3eda3e30580d9528da0273cce528ab342d98c355d6d5",
-   "size": 579195,
+   "file": "effects/restrict-card-52ec48e9fb.zip",
+   "zipSha": "52ec48e9fbce2f7045d8de9b93e5ca87059340cffed338591aef86f029a7f497",
+   "size": 580632,
    "files": [
     {
      "path": "restrict-card/effect.html",
@@ -5327,7 +5327,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5375,7 +5375,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5387,7 +5387,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5395,9 +5395,9 @@
    "id": "ribbon-link-cards",
    "name": "丝带连接卡",
    "description": "几张带发光边框的卡片（方卡或圆卡），中间用「丝带」连起来：一张卡出现后，丝带从它身上（整条边，或卡里的头像 / logo 格子）长出去，连到下一张卡。每条丝带可以选三种样子：半透明光带 / 钞票流（一排排小钞票顺着丝带流动，颜色可选各国纸币色）/ 粗箭头。7 种排版：方卡 5 种（主卡 + 侧卡 / 人像 + 右侧卡 / 左中右三联 / 中心 + 四方 / 上下两卡）+ 圆卡 2 种（资金汇聚 / 左侧汇入）。人像框空着 = 镂空，剪辑时把口播视频垫在下面。每张卡单独打去色 / 高亮关键帧，丝带跟着两头的卡变亮变暗。丝带两头的顶点可以在预览里拖，什么时候开始在素材条的小旗子上拖。",
-   "file": "effects/ribbon-link-cards-9025b42fd1.zip",
-   "zipSha": "9025b42fd1efa003fa5a9ec7e453536746c0dd752143059bc987896275f5a51f",
-   "size": 603126,
+   "file": "effects/ribbon-link-cards-a2a97bb90d.zip",
+   "zipSha": "a2a97bb90d1b72e8779349bd396cb4d8eb59b47cdd0e254895d834edb6ad5e48",
+   "size": 604563,
    "files": [
     {
      "path": "ribbon-link-cards/effect.html",
@@ -5429,7 +5429,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5477,7 +5477,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5489,7 +5489,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5497,9 +5497,9 @@
    "id": "ring-carousel",
    "name": "3D 环形轮播（Ring Carousel）",
    "description": "多张卡片在 3D 空间里围成圆环缓慢自转，前大后小、背面隐藏；可指定一张「首图」开场正对居中",
-   "file": "effects/ring-carousel-888cc02bbb.zip",
-   "zipSha": "888cc02bbb2030a0a416394dc8d15777196888263f296368ae8e08077d09e3ae",
-   "size": 580976,
+   "file": "effects/ring-carousel-7978d59d3a.zip",
+   "zipSha": "7978d59d3a14c49330aabe478dfe5e2042fadcba4765fa03dd300a761592b1fe",
+   "size": 582413,
    "files": [
     {
      "path": "ring-carousel/effect.html",
@@ -5531,7 +5531,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5579,7 +5579,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5591,7 +5591,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5599,9 +5599,9 @@
    "id": "round-flash-card",
    "name": "圆形闪光换色卡",
    "description": "圆形玻璃卡片：开场是一张偏暗的蓝色卡，闪一两下提示后亮起来，再从模糊到清晰换成另一种颜色、并出现人物。大字、英文、花体字、编号、图标、人物都能换；9 种排版（参考图 / 人物居中 / 人物在左 / 极简大字 / 环形文字 / 人名背景 / 人物单卡 / 文字单卡 / 多卡合一：2~6 张卡（每张自己选样式）靠近、糊掉，合成新卡片 C，或者留下其中一张）；可选绕着卡片转的透明丝带。去色 · 高亮关键帧、配色色块和旗标名牌卡、焦点格卡片同一套。",
-   "file": "effects/round-flash-card-903c4eb4a3.zip",
-   "zipSha": "903c4eb4a31d17466dd543daf20ca46f5fbcd50a20f28aa6a1cb46cda67b0b52",
-   "size": 614329,
+   "file": "effects/round-flash-card-0d0840190d.zip",
+   "zipSha": "0d0840190d20a130aeb1f83d25dfff867bd4d4532b3d363ec66813183e5bb95e",
+   "size": 615766,
    "files": [
     {
      "path": "round-flash-card/effect.html",
@@ -5633,7 +5633,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5681,7 +5681,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5693,7 +5693,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5701,9 +5701,9 @@
    "id": "seat-supply-demand",
    "name": "供需座位图",
    "description": "一片座位（岗位 / 名额 / 房子）和一群小人：座位多时人人有座、空位亮起（公司抢人）；座位一减少，没坐上的人变灰、走到右边排队（人抢岗位）。上方两个数字像计数器一样滚，下方一条结论标签跟着换。",
-   "file": "effects/seat-supply-demand-c50f9fcc00.zip",
-   "zipSha": "c50f9fcc006e1b54a4d6b796f84b2beb5796ab3aad4742076cb6d4f6fdc95af6",
-   "size": 574526,
+   "file": "effects/seat-supply-demand-a10af85581.zip",
+   "zipSha": "a10af8558196f1ed3429f9df94f4725c385ff7bf49fc6315b3606bb06eff9c88",
+   "size": 575963,
    "files": [
     {
      "path": "seat-supply-demand/effect.html",
@@ -5735,7 +5735,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5783,7 +5783,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5795,7 +5795,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5803,13 +5803,13 @@
    "id": "split-image-text",
    "name": "图文左右排版",
    "description": "左边一张图从下往上飞入（快进慢停：快到终点时缓缓停下），右边一块说明文字（来源 / 标题 / 信息行 / 分隔线 / 正文）从橙色遮罩线后面一行行钻出来，正文重点用色块高亮。8 种排版：左图右文、右图左文、纯文字、上图下文、大图压文、双图叠放、斜置图片、居中标题。",
-   "file": "effects/split-image-text-963ff5be25.zip",
-   "zipSha": "963ff5be25ce0f67b54ad3fc70edd4108cbac7d707d78a1a6c94be08be012d5d",
-   "size": 577716,
+   "file": "effects/split-image-text-266b5b6836.zip",
+   "zipSha": "266b5b68366bad8884ecd1aab9b5889f7dd6047aaf49e6adb600f4ef0a38f019",
+   "size": 579864,
    "files": [
     {
      "path": "split-image-text/effect.html",
-     "sha": "7c5e0d96b7613e4a48d0e6b03c0a2620753cc008db53357b783fd258d10896db"
+     "sha": "8ec3f9397be6e6d889229a3cb07c36ae179358a563b0fa94bf83c84275d4fb42"
     },
     {
      "path": "split-image-text/effect.json",
@@ -5837,7 +5837,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5885,7 +5885,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5897,7 +5897,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -5905,9 +5905,9 @@
    "id": "stitch-title-card",
    "name": "缝线标题卡",
    "description": "一张四周带缝纫线的矩形卡片：左边大标题 + 英文副标题，右边放自己的图片（或视频）。默认是可调不透明度的黑底；可以一键「去色」让整张卡片（连图片）变成黑白，再用颜色关键帧把颜色加回来；也能用关键帧让卡片切换到高亮色。预览区右键拖动可以转 X / Y / Z 三轴",
-   "file": "effects/stitch-title-card-4970e3fc37.zip",
-   "zipSha": "4970e3fc37696b5122bbda718c4fda5a64113f4b3d71430cc4076d409be06239",
-   "size": 578063,
+   "file": "effects/stitch-title-card-70d4b745fc.zip",
+   "zipSha": "70d4b745fcfb07fb3f8cda1f341d4aa71cbbed50217ae56ed5a1073602687fdc",
+   "size": 579500,
    "files": [
     {
      "path": "stitch-title-card/effect.html",
@@ -5939,7 +5939,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -5987,7 +5987,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -5999,7 +5999,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -6007,9 +6007,9 @@
    "id": "text-corridor",
    "name": "文字走廊",
    "description": "3D 透视走廊：地板、天花板、左右墙铺满重复文字，持续朝观者流动，消失点处有暗色渐层；背景透明，可无缝循环",
-   "file": "effects/text-corridor-526b7ea12a.zip",
-   "zipSha": "526b7ea12a1986675287951f18391923d1b883717a1df64d5492297168623d4d",
-   "size": 573408,
+   "file": "effects/text-corridor-70a5dc97de.zip",
+   "zipSha": "70a5dc97de7e0ab21ea1cc50afcc8c455f4a9c9b6eacb98e657ad695fb469cba",
+   "size": 574845,
    "files": [
     {
      "path": "text-corridor/effect.html",
@@ -6041,7 +6041,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -6089,7 +6089,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -6101,7 +6101,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -6109,9 +6109,9 @@
    "id": "text-transition",
    "name": "文字转场",
    "description": "一段一段文字依次出现，每两段之间可以各选一种转场（18 种，点开就有动态预览；包括「渐隐生长」上实下透的字；数字可以用「数字翻滚」像计数器一样滚）",
-   "file": "effects/text-transition-4de6ba4674.zip",
-   "zipSha": "4de6ba46749812fe2c31f97af81225099ef1255f54b7d6c21eefdc2120b0b3be",
-   "size": 572093,
+   "file": "effects/text-transition-5764905989.zip",
+   "zipSha": "5764905989b90f5905e21d23bd261573429e17794cd2e8decd4ab4e0a056f27c",
+   "size": 573530,
    "files": [
     {
      "path": "text-transition/effect.html",
@@ -6143,7 +6143,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -6191,7 +6191,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -6203,7 +6203,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -6211,9 +6211,9 @@
    "id": "timeline-axis",
    "name": "时间轴",
    "description": "一条横向时间轴从左往右画出来，每个时间点一张卡（上下交替），讲到哪一年哪一张亮起，其余压暗。",
-   "file": "effects/timeline-axis-7415cea8f5.zip",
-   "zipSha": "7415cea8f502e50b8c417368ca8cbb9fc639f5659e64887285149f431905da31",
-   "size": 572885,
+   "file": "effects/timeline-axis-ee2850c6ab.zip",
+   "zipSha": "ee2850c6abbff6c18f2c35cfc141bc7f14690b613ed764f5aaf22cad3c8d2eb2",
+   "size": 574322,
    "files": [
     {
      "path": "timeline-axis/effect.html",
@@ -6245,7 +6245,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -6293,7 +6293,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -6305,7 +6305,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   },
@@ -6313,9 +6313,9 @@
    "id": "timeline-scroll-box",
    "name": "时间轴说明框",
    "description": "底部一条会滚动的时间轴，走到哪个时间节点，那个节点亮起来，从它上方的要点卡（或圆点）拉出一个虚线说明框，框里一项项弹出这一年发生了什么。两种滚动：停靠式 / 匀速式。",
-   "file": "effects/timeline-scroll-box-565830696e.zip",
-   "zipSha": "565830696e7ab9794c0cc644df5410484ce2d4a72a8757e872bcd1bbcdeea5cf",
-   "size": 583464,
+   "file": "effects/timeline-scroll-box-1d88cbe27b.zip",
+   "zipSha": "1d88cbe27b0966de027e56ffe2a1d68eb820c08045cb6c16da0de4984afb4ad7",
+   "size": 584901,
    "files": [
     {
      "path": "timeline-scroll-box/effect.html",
@@ -6347,7 +6347,7 @@
     },
     {
      "path": "_shared/fx-cards.js",
-     "sha": "13346cb858ee6cb73debd4762fc058bef54b1e27dda9c150dc3fca5dbcd9ed24"
+     "sha": "eb184e9b9ab213fe56b8f2ed268e40869346e8ae28cbee0c0a17c6ea1ebb7ece"
     },
     {
      "path": "_shared/fx-disc.js",
@@ -6395,7 +6395,7 @@
     },
     {
      "path": "_shared/fx-skin.js",
-     "sha": "4d529bb0ac5dfa351982e6b3861f50c5a41425b4e830c543d639e59d73e1e604"
+     "sha": "9f000d736ef02f3856c037dab8849cd49b58694ff00e0f1f851fea2652d28e2c"
     },
     {
      "path": "_shared/fx-transition.js",
@@ -6407,7 +6407,7 @@
     },
     {
      "path": "_shared/view-controls.js",
-     "sha": "814973687e1eebba39c59dcc71fdf808e263b2b8f7dc2fcf0d4606e9bb6ce223"
+     "sha": "46d5027449ecf9c757371a758f25b97fe1dd2eecde71eade250a2049035ac9c0"
     }
    ]
   }
