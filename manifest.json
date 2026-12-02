@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "published": "2026-11-29T22:28:40.616Z",
- "notes": "· 「层级结构图」把某张卡藏起来（显隐 · 消失）后，它那一头横线外面的虚线也跟着一起消失，不会再悬在空中。\n· 「层级结构图」开头的生长动画有了单独的开关：右侧「持续时间」正下方多了一块「生长动画」，打勾 = 一层层长出来，取消 = 整体淡入或直接出现（二选一）。\n· 生长动画开着时，素材条上多一面「长」旗子（落在长完的那一秒）：往左拖 = 长得快，往右拖 = 长得慢。\n· 「层级结构图」的「分段时间」默认收起来了，要调时点一下展开；展开 / 收起过一次后，下次照你上次的样子。",
+ "published": "2026-12-02T18:29:04.699Z",
+ "notes": "优化了系统，新增了卡片现在比之前要快很多，卡片新增了很多的样式，需要自己去探究咯",
  "studio": {
-  "version": "v63.1",
-  "file": "studio/EffectStudio-v63.1-d217e370c7.zip",
-  "zipSha": "d217e370c7eb33e0b1c95735253a2c31e3d6dbfe5e2d42bf4469886a66127747",
-  "size": 281039,
+  "version": "v64.0",
+  "file": "studio/EffectStudio-v64.0-9f55ef54bd.zip",
+  "zipSha": "9f55ef54bd7fce02fdbf1e144329bdce45832ca7db7b2d89e0eb8d2c95ee8ca9",
+  "size": 284669,
   "files": [
    {
     "path": "server.js",
-    "sha": "4a2128bf1131b781385699309aa4d68f399742c302a58616b3c2288272be0e84"
+    "sha": "2077497183a41d7558011357cefcce9c9862757e90d3b4cb636d65edb8931f23"
    },
    {
     "path": "start.bat",
@@ -62,7 +62,7 @@
    },
    {
     "path": "public/index.html",
-    "sha": "119ae3e6f491d39c54bfdfc7105bf46a1a788a923310fe9f5c17bbb06e46ab54"
+    "sha": "914e885078c4f28569c6692aec7fbafbf23131326e100fc59ba3c40ca3103281"
    },
    {
     "path": "public/js/00-stability.js",
@@ -70,7 +70,7 @@
    },
    {
     "path": "public/js/01-base-nav.js",
-    "sha": "6ace40fc1ab8c781568b14096e9b0a43232b91af895f24e9e353ae004ba750bf"
+    "sha": "bb97b1a756327177a04eb1693a889f8e4fe61d73a3e0b74777df63264d1a50eb"
    },
    {
     "path": "public/js/02-preview.js",
@@ -94,11 +94,11 @@
    },
    {
     "path": "public/js/07-update-space.js",
-    "sha": "cfc16e48337f9b472b3c7611eb2a703aac0ad481897670ca9cc9d3b9075a262b"
+    "sha": "12fb7932ca7d4503b5e14bead1031929f61d1c4b357f66b451857ec3804854e7"
    },
    {
     "path": "public/js/10-timeline.js",
-    "sha": "9347a393dcac2dde6a884b6026c9d74a132cc63ef1400055592d9f5e2ec0823d"
+    "sha": "7563a46cbdd7655bb236c41a2fa69df6d5227b96aafa11a031707ac98384cc13"
    },
    {
     "path": "public/js/11-group.js",
@@ -122,7 +122,7 @@
    },
    {
     "path": "public/js/16-boot.js",
-    "sha": "72b13a970dea9ba353057558d1f05cd4e312cdad0cbc3aa75c341b0f9d5f56c5"
+    "sha": "e2c72eab7bb17fb9b5b1a215653f9f5bf9e74f2b2597d6c317633d6852d75f66"
    },
    {
     "path": "public/js/17-select-box.js",
@@ -182,7 +182,7 @@
    },
    {
     "path": "tools/env.js",
-    "sha": "f39aff8ab742c8acba0b813e42019309e44eb94e7c292435be2b029c23d537c6"
+    "sha": "94b67f17b23f95c604b3678f031077a29a1b2dad435250b1b9526f477c22791b"
    },
    {
     "path": "tools/github-setup.js",
@@ -190,7 +190,7 @@
    },
    {
     "path": "tools/launcher.js",
-    "sha": "219383cf0dfee3c02f6dc888d0e867ec5c630a5f5e2813aea1e01e83c96e53bd"
+    "sha": "23d591a8dca3214b35c8a749f0549f7b53e93777afe4515d7f68d5491c63a611"
    },
    {
     "path": "tools/nodeok.js",
@@ -210,7 +210,7 @@
    },
    {
     "path": "tools/update.js",
-    "sha": "223b085cfe8d12815b6ded32b79922e439419fed1166c66612cfb90916c6b61f"
+    "sha": "f12e7fab624bcabe47dcf203d680733a725da1be0f6181a4cf006d05b4bd7d04"
    },
    {
     "path": "tools/zip.js",
@@ -1148,18 +1148,18 @@
   {
    "id": "camera-push-focus",
    "name": "镜头推进·焦点转移",
-   "description": "一个前景 + 一个背景（背景默认透明，也可以放图片 / 文字 / 视频 / 时间线上的另一条素材）：开场前景清楚、可画一圈描边，背景模糊偏暗；镜头往前推，前景放大、变糊变暗、往自己那一侧让开，背景变清楚变亮，灯光从前景移到背景。可调推进距离和前后距离。版式：单前景推进 / 夹景开门 / 穿越前景 / 拉回 / 多图推拉（几张照片前后排开，一张张往前推或拉回）。背景也可以描边（默认关）。 前景 / 背景一键互换；前景、背景都能在预览里拖动、拉四角改大小。",
-   "file": "effects/camera-push-focus-cb937fbafa.zip",
-   "zipSha": "cb937fbafa6ea60a9c43c92870cf5609794aac26110a8124d4cdf487f1811b6a",
-   "size": 598412,
+   "description": "一个前景 + 一个背景（背景默认透明，也可以放图片 / 文字 / 视频 / 时间线上的另一条素材）：开场前景清楚、可画一圈描边，背景模糊偏暗；镜头往前推，前景放大、变糊变暗、往自己那一侧让开，背景变清楚变亮，灯光从前景移到背景。可调推进距离和前后距离。版式：单前景推进 / 夹景开门 / 穿越前景 / 拉回 / 多图推拉（几张照片前后排开，一张张往前推或拉回）/ 人物墙聚焦（前景人物由糊变清，身后一排人物从无到有浮出来、再压暗只留一块可挪动的高亮）。背景也可以描边（默认关）。 前景 / 背景一键互换；前景、背景都能在预览里拖动、拉四角改大小。",
+   "file": "effects/camera-push-focus-231ee37211.zip",
+   "zipSha": "231ee37211aced7252a9e18dd4dded364a0458df6a13dad916840b810fe448c2",
+   "size": 606939,
    "files": [
     {
      "path": "camera-push-focus/effect.html",
-     "sha": "8e59f0d712bd76f7218401e3563f21838186391a910cdd209b242802f3390111"
+     "sha": "9ed336b51d7c07bdc1907fa5cc2e23476d4eceb8e8033d3278cf5699655f9c8e"
     },
     {
      "path": "camera-push-focus/effect.json",
-     "sha": "f74aa2db3962dedfe7f9296184b8c40af1b0f42937738b4171c54351e8ae03af"
+     "sha": "12651a7f0ea5acdd78d6fde3c617c45b8c01eff781907e30ad231751c4536597"
     },
     {
      "path": "_shared/fx-arm-img.js",
@@ -4064,18 +4064,18 @@
   {
    "id": "image-highlight",
    "name": "图片重点标注",
-   "description": "一张截图（PDF、网页、文章）放在卡片里：在预览图上拖框画重点，荧光笔一行接一行从左往右划过，箭头慢慢伸出来指向重点。拖过几行会自动认出文字行、拆成每行一条。标注时重点以外的地方一起压暗（像聚光灯照着重点）；暗处还可以框几块「模糊区」把原文糊掉，自己在上面加中文翻译。画几个框就有几处标注，每处在素材条上有自己的「标N / 完N」旗子，开始和结束单独控制。",
-   "file": "effects/image-highlight-350db05544.zip",
-   "zipSha": "350db055443c845cfc389c1fe6e2a6ac852296c64970b381941f3aff890b61fc",
-   "size": 587751,
+   "description": "一张截图（PDF、网页、文章）放在卡片里：在预览图上拖框画重点，荧光笔一行接一行从左往右划过，箭头慢慢伸出来指向重点，标到下一处前会提前挪过去。拖过几行会自动认出文字行、拆成每行一条。标注时重点以外的地方一起压暗（像聚光灯照着重点）；暗处还可以框几块「模糊区」把原文糊掉，自己在上面加中文翻译。画几个框就有几处标注，每处在素材条上有自己的「标N / 完N」旗子，开始和结束单独控制。",
+   "file": "effects/image-highlight-4472b661da.zip",
+   "zipSha": "4472b661dab8e36e849d0d5fb3bc96328f3cffa7e8fac01841e07744690157f3",
+   "size": 592173,
    "files": [
     {
      "path": "image-highlight/effect.html",
-     "sha": "c1ab0df01b6f4658f40b8fcb621089eae5474423df2cebcc9b3d902f59feb19b"
+     "sha": "24abd0d04efeb5e36fa0cc286cf771d927cd50dc9dcba6f47cd5ce6bb093e80c"
     },
     {
      "path": "image-highlight/effect.json",
-     "sha": "94a884e36b92a3b00a47f8da0e371024b16e2522cced8e6e8c86ae6653f9a0af"
+     "sha": "be5e629fcc251963e6a48aa6b7e0e9a3287225a2f63ded2655998e67628bb4a5"
     },
     {
      "path": "_shared/fx-arm-img.js",
@@ -5292,18 +5292,18 @@
   {
    "id": "restrict-card",
    "name": "限制卡",
-   "description": "一张卡片（图片 / 视频 / 文字）先正常出现，然后变灰，再落下一个限制记号（叉 / 禁止圈 / 锁头 / 封条）。表达「限制使用、限制访问、限制观看、被禁止」。图片和视频上可以叠一段文字（有单独开关、能调字号和颜色）。",
-   "file": "effects/restrict-card-52ec48e9fb.zip",
-   "zipSha": "52ec48e9fbce2f7045d8de9b93e5ca87059340cffed338591aef86f029a7f497",
-   "size": 580632,
+   "description": "一张卡片（图片 / 视频 / 文字）先正常出现，然后变灰，再落下一个限制记号（叉 / 禁止圈 / 锁头 / 封条 / 印章，印章里的字可以随便改）。表达「限制使用、限制访问、限制观看、被禁止」。图片和视频上可以叠一段文字（有单独开关、能调字号和颜色）。",
+   "file": "effects/restrict-card-8bf341254b.zip",
+   "zipSha": "8bf341254b9a2e2ec4fec4dfb3d34aa6b7c7cbdc1c34de31b460df7446428d62",
+   "size": 583685,
    "files": [
     {
      "path": "restrict-card/effect.html",
-     "sha": "616dff3ce3ecb22d68b1d4709b215af3c4338b5e617531b9b363c8bc23fcbdd5"
+     "sha": "98520bcd31f98f6a5fa37d22b996866b118033ce0881cfdd66eda63f67a3d1e4"
     },
     {
      "path": "restrict-card/effect.json",
-     "sha": "1b3fdb5ead79f00ca8797d394368437e6fb5a9ae140028b097a5dda0646dceb6"
+     "sha": "d34c5a86da3edd382fa45b8053493266fe37ccd3313b129376235739637070cd"
     },
     {
      "path": "_shared/fx-arm-img.js",
